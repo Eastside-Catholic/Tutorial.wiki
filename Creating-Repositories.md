@@ -12,5 +12,5 @@ Select "Use or create repository...", click on the only project entry, click "Cr
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create006.PNG)
 Right click on the project, and select Team > Commit (Keyboard shortcut: Ctrl+#)
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create007.PNG)
-Type a commit message that describes your changes, click "Commit and Push" [Examples of good/bad commit messages](https://github.com/Eastside-Catholic/Tutorial/wiki/Commit-Messages)
+Type a commit message that describes your changes, click "Commit and Push" [(Examples of good/bad commit messages)](https://github.com/Eastside-Catholic/Tutorial/wiki/Commit-Messages)
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create008.PNG)
