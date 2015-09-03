@@ -17,3 +17,16 @@ This takes all of the commits that you have and puts them on github. This allows
 #### Commit *and* Push
 This is an option from the commit page. You can either commit (see above), and save your updated file(s) locally, or you can choose commit and push. This option commits what you currently have saved and pushes this and your other commits up to github.com so that others can see it and interact with it.
 
+### Pull
+This allows you to grab the most recent files up on github and pull them to your computer (This is also called *Fetching*, which you may do separately from a pull) and then the pull merges them with any currently existing files so you are up to date.
+
+### Switch To (Branch) ###
+When you switch to a new branch, you are making a parallel copy of the repository that does not affect the current master copy. This is good so you can test out adding new features separately, then merge them into the main copy when you are confident that they work. 
+
+You can switch between existing branches that are in the project by using the switch button, going to other, like it is highlighted here:
+![](http://i.imgur.com/xCL7Pwr.png)
+
+Then, click on Remote Tracking to open up the other branches that you have pulled/fetched from github. you may select one of these and view it and edit it. However, problems may arise when you change it and commit and push changes while another person is working on it, so be aware that other people may be working on their branch. 
+
+Here is what was just described:
+![](http://i.imgur.com/ULRNyzT.png)
