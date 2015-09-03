@@ -1,8 +1,9 @@
 ## Common Commands that you can do from Eclipse##
 * [Commit](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit)
+* [Push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#push)
 * [Commit and Push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit-and-push)
 * [Pull](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#pull)
-* [Switch to (Branch)](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#Switch-to-branch)
+* [Switch to (Branch)](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#switch-to-branch)
 * [Merge](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#merge)
 
 These are where you will find these commmands
