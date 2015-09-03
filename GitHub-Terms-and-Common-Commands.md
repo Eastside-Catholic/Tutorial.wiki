@@ -30,3 +30,9 @@ Then, click on Remote Tracking to open up the other branches that you have pulle
 
 Here is what was just described:
 ![](http://i.imgur.com/ULRNyzT.png)
+
+### Merge ###
+Mergeing is when you take a branch that has been split off of the main class and recombine it with the current master to update it with a new feature(s). If there are no conflicts, then thiss merge can be done automatically. If there are, start yelling and screaming for Andrew Sentman since I have not learned how to use command line to resolve conflicts yet.
+
+## Still not finding an explanation for a term?
+Check out ![this](https://help.github.com/articles/github-glossary/) glossary
