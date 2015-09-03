@@ -4,7 +4,9 @@
 * Pull
 * Switch to --> New Branch
 * Merge
-<img src="http://imgur.com/gOcVkVT"></img>
+
+These are where you will find these commmands
+![](http://i.imgur.com/gOcVkVT.png)
 
 ### Commit ###
 This is an individual change to file(s). It is like saving, but it creates a unique id that you attach a description to. This is good for keeping track of milestones that you may need to revert back to later. Commit your changes often, but not excessively. Your changes are not uploaded to GitHub.com
