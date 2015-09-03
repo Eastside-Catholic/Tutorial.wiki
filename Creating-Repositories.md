@@ -21,6 +21,7 @@
 11. Paste the url from step 3 into URI. If the Authentication section is empty, type GitHub username and password, and check "Store in Secure Store"
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create009.PNG)
 12. Click Next
+
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create010.PNG)
 13. Click Finish
 ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create011.PNG)
