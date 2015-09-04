@@ -1,3 +1,4 @@
+[[Home]]
 ## Common Commands that you can do from Eclipse##
 * [Commit](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit)
 * [Push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#push)
@@ -11,7 +12,7 @@ These are where you will find these commmands
 ![](http://i.imgur.com/gOcVkVT.png)
 
 ### Commit ###
-This is an individual change to file(s). It is like saving, but it creates a unique id that you attach a description to. This is good for keeping track of milestones that you may need to revert back to later. Commit your changes often, but not excessively. These changes are not uploaded to GitHub.com, and require a [push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#push) to do so. For effective naming of commit messages, please see [this page]HGHJJGF
+This is an individual change to file(s). It is like saving, but it creates a unique id that you attach a description to. This is good for keeping track of milestones that you may need to revert back to later. Commit your changes often, but not excessively. These changes are not uploaded to GitHub.com, and require a [push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#push) to do so. For effective naming of commit messages, please see [[Commit Messages]]
 
 ### Push ###
 This takes all of the [commits](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit) that you have and puts them on github. This allows others to see and interact with your [commits](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit) and for you to be happy that your work is being showed off.
