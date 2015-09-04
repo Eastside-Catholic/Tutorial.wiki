@@ -14,5 +14,15 @@
         * The code should look like this:
 ```
     class Ghost:
-        double pacmanDistance()
+        double pacmanDistance():
+            return 5
+    class RedGhost extends Ghost:
+        void beARedGhost():
+            print "I am red and "+pacmanDistance()+" away from pacman"
+    class RedGhost extends Ghost:
+        void beAGreenGhost():
+            print "I am green and "+pacmanDistance()+" away from pacman"
+    class RedGhost extends Ghost:
+        void beABlueGhost():
+            print "I am blue and "+pacmanDistance()+" away from pacman"
 ```
