@@ -10,8 +10,8 @@
 
 * Using inheritance can save a lot of work.
     * If there are several classes that do similar things, they should extend a parent class that contains the shared code.
-        * Every type of ghost needs a method to calculate their distance from pacman: double pacmanDistance()
-        * The code should look like this:
+        * For example, the following code saves us from having to add double pacmanDistance() to every type of ghost.
+        * This also means if we decide to change double pacmanDistance(), we only need to change it in one place.
 ```
     class Ghost:
         double pacmanDistance():
