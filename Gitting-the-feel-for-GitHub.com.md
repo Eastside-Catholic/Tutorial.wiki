@@ -1,11 +1,14 @@
+#Welcome to GitHub!#
 ![](http://i.imgur.com/HBlB26Q.png)
-So, you have recently made your account and are interested in exploring the site. 
 
-Let's take a closer look at three parts of your dashboard.
+#####So...
+So, you have recently made your account and are interested in exploring the site. You probably have a home page that looks similar to the picture above.
+
+######Let's take a closer look at three parts of your dashboard.
 ![Dashboard](http://i.imgur.com/AmMrd6d.png)
 
-###1. First of All... Email Settings###
-The first thing I would recommend doing is continuing to set up your profile. Click on where there is the number one in the picture open options. Explore both the "My Profile" as well as "Settings". In Settings, for email, make sure your settings are set that you receive only email you subscribe to:
+###1. First of All - Email Settings!###
+The first thing I would recommend doing is continuing to set up your profile. Click on where there is the number one in the picture open options. Explore both the "My Profile" as well as "Settings". In Settings, for email, make sure your settings are set that you receive only email you subscribe to. Otherwise - Death by Spam.
 
 ![settings](http://i.imgur.com/zkUU50Z.png)
 
