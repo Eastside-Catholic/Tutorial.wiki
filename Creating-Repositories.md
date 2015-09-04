@@ -30,11 +30,11 @@
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create101.PNG)
 
-9. Right click on the project, and select Team > Commit (Keyboard shortcut: Ctrl+#)
+9. Right click on the project, and select Team > [Commit](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit) (Keyboard shortcut: Ctrl+#)
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create007.PNG)
 
-10. Type a commit message that describes your changes, click "Commit and Push" [(Examples of good/bad commit messages)](https://github.com/Eastside-Catholic/Tutorial/wiki/Commit-Messages)
+10. Type a commit message that describes your changes, click "[Commit and Push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit-and-push)" [(Examples of good/bad commit messages)](https://github.com/Eastside-Catholic/Tutorial/wiki/Commit-Messages)
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/create008.PNG)
 
