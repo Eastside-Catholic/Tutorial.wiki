@@ -7,3 +7,4 @@ Please visit the following pages that we have created for help! They are general
 * [[Commit Messages]]
 * [[What is EGit?]]
 * [[External Resources]]
+* [[Misc. Tips]]
