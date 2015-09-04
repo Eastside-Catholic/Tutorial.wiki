@@ -1,1 +1,1 @@
-EGit is the built in GitHub control system. It comes preinstalled with Eclipse, and utilizes [JGit](http://www.eclipse.org/jgit/), in order to make it easy for Eclipse user to fully utilize GitHub with their programming needs.
+EGit is the built in GitHub control system for Eclipse. It utilizes [JGit](http://www.eclipse.org/jgit/), in order to make it easy for Eclipse user to take advantage of GitHub for all of their programming needs.
