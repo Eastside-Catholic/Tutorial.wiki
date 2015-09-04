@@ -28,4 +28,4 @@
 
 8. Click Finish.
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/clone009.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/clone008.PNG)
