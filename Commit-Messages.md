@@ -1,4 +1,4 @@
-{Click to go back to Home Page}(https://github.com/Eastside-Catholic/Tutorial/wiki/Home)
+[Click to go back to Home Page](https://github.com/Eastside-Catholic/Tutorial/wiki/Home)
 
 ![](http://imgs.xkcd.com/comics/git_commit.png)
 
