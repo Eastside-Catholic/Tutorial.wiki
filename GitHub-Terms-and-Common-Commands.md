@@ -5,6 +5,7 @@
 * [Pull](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#pull)
 * [Switch to (Branch)](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#switch-to-branch)
 * [Merge](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#merge)
+* [Fork](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#fork)
 
 These are where you will find these commmands
 ![](http://i.imgur.com/gOcVkVT.png)
@@ -34,6 +35,9 @@ Here is what was just described:
 
 ### Merge ###
 Mergeing is when you take a branch that has been split off of the main class and recombine it with the current master to update it with a new feature(s). If there are no conflicts, then thiss merge can be done automatically. If there are, start yelling and screaming for Andrew Sentman since I have not learned how to use command line to resolve conflicts yet.
+
+### Fork ###
+Forking makes a copy of the entire repository that you will probably not remerge into. This is also used if you want to just take a high profile user's entire repository as a whole then work in your own direction. In this class, you will probably be forking templates that may be created into your own repository, but for group projects making branches would probably be better.
 
 ## Still not finding an explanation for a term?
 Check out [this](https://help.github.com/articles/github-glossary/) glossary.
