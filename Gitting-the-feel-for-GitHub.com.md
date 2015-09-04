@@ -2,7 +2,7 @@
 ![](http://i.imgur.com/HBlB26Q.png)
 
 #####So...
-So, you have recently made your account and are interested in exploring the site. You probably have a home page that looks similar to the picture above.
+You have recently made your account and are interested in exploring the site. You probably have a home page that looks similar to the picture above.
 
 ######Let's take a closer look at three parts of your dashboard.
 ![Dashboard](http://i.imgur.com/AmMrd6d.png)
