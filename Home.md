@@ -1,4 +1,4 @@
-#Welcome to the Tutorial wiki
+#Welcome to the Tutorial Wiki
 
 This will soon have a great wiki to help you understand GitHub!
 
