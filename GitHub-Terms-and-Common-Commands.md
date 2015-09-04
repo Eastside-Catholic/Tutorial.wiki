@@ -1,4 +1,4 @@
-[[Home]]
+[Click to go back to Home Page](https://github.com/Eastside-Catholic/Tutorial/wiki/Home)
 ## Common Commands that you can do from Eclipse##
 * [Commit](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#commit)
 * [Push](https://github.com/Eastside-Catholic/Tutorial/wiki/GitHub-Terms-and-Common-Commands#push)
